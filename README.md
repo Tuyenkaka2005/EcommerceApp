@@ -37,10 +37,45 @@ Dự án được tổ chức theo tiêu chuẩn Clean Code, tách biệt rõ r�
 
 ```text
 EcommerceApp/
-├── Models/          # Định nghĩa cấu trúc dữ liệu (Product, CartItem)
-├── Services/        # Chứa logic gọi API (ProductService)
-├── ViewModels/      # Xử lý logic nghiệp vụ và state (ProductViewModel, CartViewModel)
-├── Views/           # Chứa các màn hình chính (Home, Detail, Cart, Success)
-├── Components/      # Các UI Component có thể tái sử dụng (Card, Stepper, Skeleton)
-└── EcommerceApp.swift # Entry point & cấu hình EnvironmentObject
+│
+├── Models/
+│   ├── Product.swift
+│   ├── CartItem.swift
+│   └── Category.swift
+│
+├── Services/
+│   └── ProductService.swift
+│
+├── ViewModels/
+│   ├── ProductViewModel.swift
+│   ├── CartViewModel.swift
+│   └── FavoriteViewModel.swift
+│
+├── Views/
+│   ├── HomeView.swift
+│   ├── ProductDetailView.swift
+│   ├── CartView.swift
+│   ├── CheckoutView.swift
+│   └── SuccessView.swift
+│
+├── Components/
+│   ├── ProductCardView.swift
+│   ├── CartItemView.swift
+│   ├── QuantityStepper.swift
+│   ├── PriceView.swift
+│   └── EmptyCartView.swift
+│
+└── EcommerceApp.swift
+```
+UI FLOW
+```
+Home
+├── Product Detail
+│     └── Add To Cart
+│
+├── Cart
+│     └── Checkout
+│            └── Success
+│
+└── Favorites
 ```
